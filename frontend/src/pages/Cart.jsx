@@ -43,7 +43,7 @@ export default function Cart() {
             <span>Total:</span>
             <span>₹{total}</span>
           </div>
-          <button onClick={checkout} className="mt-6 bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700">
+          <button onClick={checkout} className="mt-6 bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 cursor-pointer">
             Checkout
           </button>
         </div>
